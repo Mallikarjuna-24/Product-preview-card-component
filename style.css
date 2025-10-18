@@ -16,7 +16,7 @@ main{
     height: 450px;
     display: flex;
     flex-direction: row;
-    margin: 150px auto 50px auto;
+    margin: 180px auto 50px auto;
     border-radius: 10px;
     overflow: hidden;
     font-family: "Montserrat", sans-serif;
@@ -142,3 +142,4 @@ footer{
         margin-bottom: 20px;
     }
 }
+
